@@ -1,0 +1,54 @@
+list_unmatched error:\nTraceback (most recent call last):
+  File "C:\Users\hemu2\OneDrive\Desktop\placement_web_app\storage.py", line 184, in list_unmatched
+    df = pd.read_csv(OUTPUT_REVIEW, dtype=str).fillna('')
+  File "C:\Users\hemu2\OneDrive\Desktop\placement_web_app\venv\lib\site-packages\pandas\io\parsers\readers.py", line 1026, in read_csv
+    return _read(filepath_or_buffer, kwds)
+  File "C:\Users\hemu2\OneDrive\Desktop\placement_web_app\venv\lib\site-packages\pandas\io\parsers\readers.py", line 620, in _read
+    parser = TextFileReader(filepath_or_buffer, **kwds)
+  File "C:\Users\hemu2\OneDrive\Desktop\placement_web_app\venv\lib\site-packages\pandas\io\parsers\readers.py", line 1620, in __init__
+    self._engine = self._make_engine(f, self.engine)
+  File "C:\Users\hemu2\OneDrive\Desktop\placement_web_app\venv\lib\site-packages\pandas\io\parsers\readers.py", line 1898, in _make_engine
+    return mapping[engine](f, **self.options)
+  File "C:\Users\hemu2\OneDrive\Desktop\placement_web_app\venv\lib\site-packages\pandas\io\parsers\c_parser_wrapper.py", line 93, in __init__
+    self._reader = parsers.TextReader(src, **kwds)
+  File "pandas/_libs/parsers.pyx", line 581, in pandas._libs.parsers.TextReader.__cinit__
+pandas.errors.EmptyDataError: No columns to parse from file
+
+list_unmatched error:\nTraceback (most recent call last):
+  File "C:\Users\hemu2\OneDrive\Desktop\placement_web_app\storage.py", line 184, in list_unmatched
+    df = pd.read_csv(OUTPUT_REVIEW, dtype=str).fillna('')
+  File "C:\Users\hemu2\OneDrive\Desktop\placement_web_app\venv\lib\site-packages\pandas\io\parsers\readers.py", line 1026, in read_csv
+    return _read(filepath_or_buffer, kwds)
+  File "C:\Users\hemu2\OneDrive\Desktop\placement_web_app\venv\lib\site-packages\pandas\io\parsers\readers.py", line 620, in _read
+    parser = TextFileReader(filepath_or_buffer, **kwds)
+  File "C:\Users\hemu2\OneDrive\Desktop\placement_web_app\venv\lib\site-packages\pandas\io\parsers\readers.py", line 1620, in __init__
+    self._engine = self._make_engine(f, self.engine)
+  File "C:\Users\hemu2\OneDrive\Desktop\placement_web_app\venv\lib\site-packages\pandas\io\parsers\readers.py", line 1898, in _make_engine
+    return mapping[engine](f, **self.options)
+  File "C:\Users\hemu2\OneDrive\Desktop\placement_web_app\venv\lib\site-packages\pandas\io\parsers\c_parser_wrapper.py", line 93, in __init__
+    self._reader = parsers.TextReader(src, **kwds)
+  File "pandas/_libs/parsers.pyx", line 581, in pandas._libs.parsers.TextReader.__cinit__
+pandas.errors.EmptyDataError: No columns to parse from file
+
+resolve_unmatched_row: failed to append new attendance row:\nTraceback (most recent call last):
+  File "C:\Users\hemu2\OneDrive\Desktop\placement_web_app\storage.py", line 283, in resolve_unmatched_row
+    existing = existing.append(new_att, ignore_index=True)
+  File "C:\Users\hemu2\OneDrive\Desktop\placement_web_app\venv\lib\site-packages\pandas\core\generic.py", line 6321, in __getattr__
+    return object.__getattribute__(self, name)
+AttributeError: 'DataFrame' object has no attribute 'append'. Did you mean: '_append'?
+
+resolve_unmatched_row unexpected error:\nTraceback (most recent call last):
+  File "C:\Users\hemu2\OneDrive\Desktop\placement_web_app\storage.py", line 215, in resolve_unmatched_row
+    att.to_csv(OUTPUT_ATTENDANCE, index=False)
+  File "C:\Users\hemu2\OneDrive\Desktop\placement_web_app\venv\lib\site-packages\pandas\util\_decorators.py", line 333, in wrapper
+    return func(*args, **kwargs)
+  File "C:\Users\hemu2\OneDrive\Desktop\placement_web_app\venv\lib\site-packages\pandas\core\generic.py", line 3989, in to_csv
+    return DataFrameRenderer(formatter).to_csv(
+  File "C:\Users\hemu2\OneDrive\Desktop\placement_web_app\venv\lib\site-packages\pandas\io\formats\format.py", line 1014, in to_csv
+    csv_formatter.save()
+  File "C:\Users\hemu2\OneDrive\Desktop\placement_web_app\venv\lib\site-packages\pandas\io\formats\csvs.py", line 251, in save
+    with get_handle(
+  File "C:\Users\hemu2\OneDrive\Desktop\placement_web_app\venv\lib\site-packages\pandas\io\common.py", line 873, in get_handle
+    handle = open(
+PermissionError: [Errno 13] Permission denied: 'attendance_log.csv'
+

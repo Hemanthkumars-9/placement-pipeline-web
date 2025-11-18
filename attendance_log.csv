@@ -1,0 +1,10 @@
+attendance_id,event_name,event_date,company_or_organizer,event_type,raw_name,raw_email,student_id,attendance_status,result,lpa,matched,match_score
+c1fbee7a-5b10-4837-b513-cb2bc18e78e0,TCS Placement,2025-11-10,TCS,Placement,Anita Sharma,anita.sharma@gmail.com,S001,Attended,Selected,7.0,True,
+2359f0ff-caec-4a6d-8fb7-f190c57c9e66,LNT Placement,2025-11-11,LNT,Placement,Suresh Patil,suresh.patil@gmail.com,,Attended,Not Selected,,False,41
+69bb8e6e-efbb-4e86-9669-13810defa15d,Amazon Internship,2025-11-12,Amazon,Internship,Meera Iyer,meera.iyer@gmail.com,S003,Attended,Selected,0.0,True,
+5cbc703b-8efd-418f-8b56-05aad15b6871,TCS Placement,2025-11-10,TCS,Placement,Anita Sharma,anita.sharma@gmail.com,S001,Attended,Selected,7.0,True,
+bb8fad9c-bef3-4df3-ba37-1d87efe67f6f,LNT Placement,2025-11-11,LNT,Placement,Suresh Patil,suresh.patil@gmail.com,,Attended,Not Selected,,False,41
+2acda847-30ff-4b5b-9b2f-4e05279b3ffe,Amazon Internship,2025-11-12,Amazon,Internship,Meera Iyer,meera.iyer@gmail.com,S003,Attended,Selected,0.0,True,
+c91b82d7-f7f2-4994-8f3a-f85ac3d76bfc,TCS Placement,2025-11-10,TCS,Placement,Anita Sharma,anita.sharma@gmail.com,S001,Attended,Selected,7.0,True,
+c2e8e263-e523-4b89-b674-2f0baf008d81,LNT Placement,2025-11-11,LNT,Placement,Unknown Student,unknown.student@gmail.com,,Attended,Not Selected,,False,22
+a2d675be-4536-4661-8fac-75d5feb6f3de,Amazon Internship,2025-11-12,Amazon,Internship,Meera Iyer,meera.iyer@gmail.com,S003,Attended,Selected,0.0,True,

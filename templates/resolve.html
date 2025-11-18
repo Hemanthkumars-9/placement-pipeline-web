@@ -1,0 +1,40 @@
+﻿<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Resolve Unmatched</title>
+  <style>table { border-collapse: collapse; } td, th { border: 1px solid #ccc; padding: 6px; }</style>
+</head>
+<body>
+  <h1>Resolve Unmatched Rows</h1>
+  <p><a href="/">Back</a></p>
+  <table>
+    <thead>
+      <tr><th>Fingerprint</th><th>Name</th><th>Email</th><th>Company</th><th>Event</th><th>Action</th></tr>
+    </thead>
+    <tbody>
+      {% for r in rows %}
+      <tr>
+        <td>{{ r.fingerprint }}</td>
+        <td>{{ r.raw_name }}</td>
+        <td>{{ r.raw_email }}</td>
+        <td>{{ r.company_or_organizer }}</td>
+        <td>{{ r.event_type }}</td>
+        <td>
+          <form action="/resolve_row" method="post">
+            <input type="hidden" name="fingerprint" value="{{ r.fingerprint }}">
+            <select name="student_id">
+              <option value="">-- select student --</option>
+              {% for s in students %}
+                <option value="{{ s.student_id }}">{{ s.student_id }} - {{ s.name }} ({{ s.email }})</option>
+              {% endfor %}
+            </select>
+            <button type="submit">Resolve</button>
+          </form>
+        </td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</body>
+</html>
